@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+numpy
+pillow
+tqdm
+faiss-cpu
+transformers
+huggingface-hub
